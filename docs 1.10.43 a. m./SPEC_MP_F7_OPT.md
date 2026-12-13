@@ -34,4 +34,8 @@ El criterio de parada es la norma infinito de `P_[l,u](x - grad f(x)) - x`, con 
 
 ## Criterios de salida del hito
 
-El hito queda técnicamente aceptable cuando pasen en la máquina/revisión del usuario: configuración y construcción Release, CTest, sanitizadores disponibles, instalación, compilación y ejecución del consumidor externo, oráculo R independiente, revisión de símbolos/API/ABI, verificación SHA-256 y actualización del estado de aceptación. Hasta entonces, cada puerta permanece pendiente aunque los ensayos auxiliares de este espacio de trabajo pasen.
+## Resultado del hito
+
+El autor informó que las puertas locales de OPT-H01 pasaron en macOS el 13-12-2026: configuración y construcción Release, CTest, ASan/UBSan, instalación, consumidor externo, símbolos/API/ABI, oráculo R independiente y verificación SHA-256. El detalle está en [`ESTADO_ACEPTACION.md`](ESTADO_ACEPTACION.md). Este resultado corresponde a las salidas de esa máquina; no completa MP-F7 ni establece convergencia global.
+
+La implementación de terminaciones `MAX_ITERATIONS` y `LINE_SEARCH_STALLED` está documentada, pero sus rutas aún no tienen aserciones directas en la prueba C del contrato. Esa cobertura se mantiene como trabajo pendiente dentro de OPT-H01.

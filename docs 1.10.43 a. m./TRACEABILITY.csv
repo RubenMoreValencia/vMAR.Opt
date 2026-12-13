@@ -1,0 +1,9 @@
+requirement_id,requirement,implementation,evidence,status
+OPT-H01-R01,"Runtime dimension n and checked workspace sizing","include/vmar_opt/opt.h; src/opt.c","tests/test_opt.c; workspace sizing contract","PASS locally: positive dimension and workspace size checked; overflow guard is implemented but not directly tested"
+OPT-H01-R02,"Caller objective and gradient callback","include/vmar_opt/opt.h; src/opt.c","tests/test_opt.c; reference/run_in_RStudio_OPT_H01.R","PASS locally: callback contract, CTest, and independent R oracle"
+OPT-H01-R03,"Unconstrained or finite box constraints","src/opt.c","tests/test_opt.c; installed consumer","PASS locally: interior and box-boundary quadratic cases"
+OPT-H01-R04,"Projected gradient and Armijo backtracking","src/opt.c","docs/API_ABI.md; tests/test_opt.c; installed consumer","PASS for OPT-H01 acceptance cases; no general convergence claim"
+OPT-H01-R05,"Separate API errors from algorithmic termination","include/vmar_opt/opt.h; src/opt.c","tests/test_opt.c; docs/API_ABI.md","API errors and projected-gradient termination exercised; MAX_ITERATIONS and LINE_SEARCH_STALLED not directly test-covered"
+OPT-H01-R06,"Caller-owned workspace and no global solver state","include/vmar_opt/opt.h; src/opt.c","docs/API_ABI.md; source review","Implemented and reviewed; no allocation/global solver state in this implementation"
+OPT-H01-R07,"Use pinned NumAlg operations","CMakeLists.txt; docs/dependencies.lock","NumAlg configure/build/install logs; clean commit check","PASS locally with exact locked commit 3f358526315363b17569ae3a00ba37a810f92695"
+OPT-H01-R08,"Install package and external consumer","CMakeLists.txt; examples/installed_consumer","consumer configure/build/run logs","PASS locally; consumer returned x=[1, -1], f=3"
