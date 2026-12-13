@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this unpublished candidate only after reviewing and accepting it."
+title: "vMAR.Opt: optimization library for the vMAR ecosystem"
+authors:
+  - family-names: "More Valencia"
+    given-names: "Rubén Alexander"
+version: "0.1.0-candidate"
+license: MIT
+type: software

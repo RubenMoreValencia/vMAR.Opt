@@ -1,0 +1,8 @@
+# Dependency lock for OPT-H01. Source provenance and acceptance status are distinct.
+provider=vMAR.NumAlg
+version_candidate=1.3.0
+commit=3f358526315363b17569ae3a00ba37a810f92695
+source_kind=local_git_checkout
+acceptance_status=candidate_under_review_not_claimed_published_or_accepted
+required_capabilities=vector_dot,vector_norm_linf
+replacement_policy=no_HEAD_substitution_no_automatic_update

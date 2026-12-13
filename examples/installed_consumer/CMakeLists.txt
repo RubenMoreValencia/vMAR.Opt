@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(vmar_opt_installed_consumer LANGUAGES C)
+set(CMAKE_C_STANDARD 23)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+find_package(vmar_opt CONFIG REQUIRED)
+add_executable(opt_external_consumer main.c)
+target_link_libraries(opt_external_consumer PRIVATE vmar::opt)

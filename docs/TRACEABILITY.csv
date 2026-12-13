@@ -1,0 +1,9 @@
+requirement_id,requirement,implementation,evidence,status
+OPT-H01-R01,"Dimension n and checked workspace sizing","include/vmar_opt/opt.h; src/opt.c","tests/test_opt.c","implemented; local C run only"
+OPT-H01-R02,"Caller objective and gradient callback","include/vmar_opt/opt.h; src/opt.c","tests/test_opt.c; reference/run_in_RStudio_OPT_H01.R","implemented; Mac acceptance pending"
+OPT-H01-R03,"Unbounded or finite box constraints","src/opt.c","tests/test_opt.c","implemented; Mac acceptance pending"
+OPT-H01-R04,"Projected gradient and Armijo backtracking","src/opt.c","docs/API_ABI.md","implemented; numerical adequacy bounded by declared assumptions"
+OPT-H01-R05,"Separate API errors from algorithmic termination","include/vmar_opt/opt.h; src/opt.c","tests/test_opt.c","implemented; Mac acceptance pending"
+OPT-H01-R06,"Caller-owned workspace and no global solver state","include/vmar_opt/opt.h; src/opt.c","docs/API_ABI.md","implemented; source review"
+OPT-H01-R07,"Use pinned NumAlg operations","CMakeLists.txt; docs/dependencies.lock","docs/ACEPTACION_MACOS.md","pending native dependency gate"
+OPT-H01-R08,"Install package and external consumer","CMakeLists.txt; examples/installed_consumer","docs/ACEPTACION_MACOS.md","pending Mac acceptance"
